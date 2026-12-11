@@ -2,6 +2,7 @@
 
 **English** | [简体中文](./README_zh.md)
 
+# 🛍️ 一键电商详情页技能
 # 🛍️ 1Click Ecom PDP Skill
 
 **Generate high-converting e-commerce main images and Product Detail Pages (PDP) in one click.**
